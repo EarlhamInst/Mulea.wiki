@@ -11,7 +11,7 @@ devtools::build_vignettes()
 then click Build $ Reload in RStudio under Build tab. After that follow with:
 devtools::build_vignettes()
 
-# to display the vignette
+## to display the vignette
 
 click Build $ Reload in RStudio again and execute the following :
 vignette("MulEA")
