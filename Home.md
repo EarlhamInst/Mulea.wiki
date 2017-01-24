@@ -11,7 +11,9 @@ apt-get update
 apt-get install r-base r-base-dev  
 apt-get install libatlas3-base  
 apt-get install libopenblas-base  
-* Install sialala
+* Install RStudio:  
+Go to https://www.rstudio.com/products/rstudio/download/ and download for example rstudio-1.0.136-amd64.deb  
+dpkg -i rstudio-1.0.136-amd64.deb
 
 ## Installation
 
