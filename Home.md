@@ -21,7 +21,8 @@ dpkg -i rstudio-1.0.136-amd64.deb
 git clone https://github.com/TGAC/Mulea.git  
 * Install all dependencies of MulEA package:  
 source("https://bioconductor.org/biocLite.R")  
-biocLite(c("DBI", "RSQLite", "topGO", "plyr", "knitr", "rmarkdown"))
+biocLite(c("DBI", "RSQLite", "topGO", "plyr", "knitr", "rmarkdown"))  
+* Go to the run installation step of installation. :P
 
 
 ## Installation
