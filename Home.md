@@ -2,7 +2,7 @@ Welcome to the Mulea wiki!
 
 ## Environment Set Up
 
-To develop, build and etc. MulEA on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on.
+To develop, build and etc. MulEA on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on. Optional steps are with asterix *.
 
 ### Ubuntu (Debian)
 
@@ -14,6 +14,8 @@ apt-get install libopenblas-base
 * Install RStudio*:  
 Go to https://www.rstudio.com/products/rstudio/download/ and download for example rstudio-1.0.136-amd64.deb  
 dpkg -i rstudio-1.0.136-amd64.deb
+
+
 
 ## Installation
 
