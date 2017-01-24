@@ -46,3 +46,12 @@ devtools::build_vignettes()
 click Build $ Reload in RStudio again and execute the following: 
 vignette("MulEA")
 
+## Known Problems
+
+Create the file /etc/ld.so.conf.d/java.conf with the following entries:  
+/usr/lib/jvm/java-8-oracle/jre/lib/amd64  
+/usr/lib/jvm/java-8-oracle/jre/lib/amd64/server
+
+sudo ldconfig
+apt-get install r-cran-rjava
+R CMD javareconf
