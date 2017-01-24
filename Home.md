@@ -1,5 +1,15 @@
 Welcome to the Mulea wiki!
 
+## Environment Set Up
+
+To develop, build and etc. MulEA on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on.
+
+* Install R on your machine:
+aasdasdasd
+asdasdsadad
+Asdsadas dasdad
+* Install sialala
+
 ## Installation
 
 To build MulEA with vignettes you need to follow instructions below:
