@@ -21,6 +21,8 @@ dpkg -i rstudio-1.0.136-amd64.deb
 git clone https://github.com/TGAC/Mulea.git  
 * Install all dependencies of MulEA package, you can do it by hands or using this long line of code:  
 install.packages(gsub("\\s.*", "", trimws(unlist(strsplit(dcf[, intersect(c("Depends", "Imports", "Suggests"), colnames(read.dcf(file.path("~/repositories/Mulea/Rpackage/", "DESCRIPTION"))))], ","), use.names=FALSE)))[gsub("\\s.*", "", trimws(unlist(strsplit(dcf[, intersect(c("Depends", "Imports", "Suggests"), colnames(read.dcf(file.path("~/repositories/Mulea/Rpackage/", "DESCRIPTION"))))], ","), use.names=FALSE))) != "R"])  
+source("https://bioconductor.org/biocLite.R")  
+biocLite()  
 
 
 ## Installation
