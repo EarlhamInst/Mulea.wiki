@@ -19,10 +19,9 @@ Go to https://www.rstudio.com/products/rstudio/download/ and download for exampl
 dpkg -i rstudio-1.0.136-amd64.deb  
 * Get sources of MulEA project (Galaxy plug-in, Knowledge DB scripts, R package):  
 git clone https://github.com/TGAC/Mulea.git  
-* Install all dependencies of MulEA package, you can do it by hands or using this long line of code:  
-install.packages(gsub("\\s.*", "", trimws(unlist(strsplit(dcf[, intersect(c("Depends", "Imports", "Suggests"), colnames(read.dcf(file.path("~/repositories/Mulea/Rpackage/", "DESCRIPTION"))))], ","), use.names=FALSE)))[gsub("\\s.*", "", trimws(unlist(strsplit(dcf[, intersect(c("Depends", "Imports", "Suggests"), colnames(read.dcf(file.path("~/repositories/Mulea/Rpackage/", "DESCRIPTION"))))], ","), use.names=FALSE))) != "R"])  
+* Install all dependencies of MulEA package:  
 source("https://bioconductor.org/biocLite.R")  
-biocLite()  
+biocLite(c())
 
 
 ## Installation
