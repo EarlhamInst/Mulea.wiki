@@ -4,6 +4,8 @@ Welcome to the Mulea wiki!
 
 To develop, build and etc. MulEA on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on.
 
+### Ubuntu (Debian)
+
 * Install R on your machine:  
 apt-get update  
 apt-get install r-base r-base-dev  
