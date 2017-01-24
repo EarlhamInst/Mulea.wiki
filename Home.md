@@ -21,12 +21,12 @@ To build MulEA with vignettes you need to follow instructions below:
 * open the Mulea.Rproj project in R Studio 
 * run installation
 
-install.packages(c("devtools", "roxygen2", "testthat", "knitr", "rmarkdown"))
-devtools::install_github("hadley/devtools", force = TRUE)
-library(devtools)
-devtools::build_vignettes()
+install.packages(c("devtools", "roxygen2", "testthat", "knitr", "rmarkdown"))  
+devtools::install_github("hadley/devtools", force = TRUE)  
+library(devtools)  
+devtools::build_vignettes()  
 
-then click Build $ Reload in RStudio under Build tab. After that follow with:
+then click Build $ Reload in RStudio under Build tab. After that follow with:  
 devtools::build_vignettes()
 
 ## to display the vignette
