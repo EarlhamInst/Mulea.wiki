@@ -9,6 +9,8 @@ To develop, build and etc. MulEA on your own computer you have to install some n
 * Install R on your machine:  
 apt-get update  
 apt-get install r-base r-base-dev  
+apt-get install libatlas3-base  
+apt-get install libopenblas-base  
 * Install sialala
 
 ## Installation
