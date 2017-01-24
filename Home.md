@@ -22,7 +22,7 @@ git clone https://github.com/TGAC/Mulea.git
 * Install all dependencies of MulEA package:  
 source("https://bioconductor.org/biocLite.R")  
 biocLite(c("DBI", "RSQLite", "topGO", "plyr", "knitr", "rmarkdown"))  
-* Go to the run installation step of installation. :P
+* Go to the run installation step of Installation paragraph. :P
 
 
 ## Installation
