@@ -48,10 +48,12 @@ vignette("MulEA")
 
 ## Known Problems
 
+### rJava problem
+
 Create the file /etc/ld.so.conf.d/java.conf with the following entries:  
 /usr/lib/jvm/java-8-oracle/jre/lib/amd64  
 /usr/lib/jvm/java-8-oracle/jre/lib/amd64/server
 
-sudo ldconfig
-apt-get install r-cran-rjava
-R CMD javareconf
+sudo ldconfig  
+apt-get install r-cran-rjava  
+R CMD javareconf  
